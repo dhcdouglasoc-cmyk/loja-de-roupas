@@ -1,11 +1,83 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Loja de roupas</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JOYLE BRAND | Moda feminina em Ribeirão Preto</title>
+  <meta name="description" content="Moda feminina minimalista em Ribeirão Preto. Visite a loja ou peça pelo WhatsApp, com envio para todo o Brasil.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <h1>Nome</h1>
+  <header>
+    <a class="logo" href="#">JOYLE</a>
+    <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#colecoes">Coleções</a><a href="#looks">Looks</a><a href="#sobre">Sobre</a><a href="#visite">Visite</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Peças simples, para usar do seu jeito</h1>
+        <p>Moda feminina em Ribeirão Preto, com envio para todo o Brasil.</p>
+        <a class="botao" href="https://wa.me/5516992746440?text=Oi%21%20Vim%20pelo%20site%20da%20Joyle." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+      <img class="foto" src="imagens/foto-principal.jpg" alt="Mulher usando vestido longo branco, com pulseiras douradas no braço" width="900" height="1155" fetchpriority="high">
+    </section>
+
+    <section class="destaque">
+      <div><h2>Para as festas</h2><p>Off white, vermelho e preto.</p>
+      <a class="botao" href="https://wa.me/5516992746440?text=Oi%21%20Quero%20ver%20as%20pe%C3%A7as%20de%20Natal." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div>
+      <img class="foto" src="imagens/merry.jpg" alt="Três peças tomara que caia curtas em cabides, nas cores off white, vermelha e preta" width="900" height="1191" loading="lazy">
+    </section>
+
+    <section id="colecoes">
+      <h2>Coleções</h2>
+      <ul class="grade">
+        <li><a href="https://wa.me/5516992746440?text=Oi%21%20Quero%20ver%20os%20modelos%20de%20Conjuntos." target="_blank" rel="noopener">
+          <img class="foto" src="imagens/conjuntos.jpg" alt="Cinco conjuntos em manequins, com blusas branca, rosa, amarela, azul e preta e short branco" width="900" height="1200" loading="lazy"><span>Conjuntos</span></a></li>
+        <li><a href="https://wa.me/5516992746440?text=Oi%21%20Quero%20ver%20os%20modelos%20de%20Vestidos." target="_blank" rel="noopener">
+          <img class="foto" src="imagens/vestidos.jpg" alt="Três vestidos midi franzidos em manequins, nas cores preta, azul-claro e marrom" width="900" height="1131" loading="lazy"><span>Vestidos</span></a></li>
+        <li><a href="https://wa.me/5516992746440?text=Oi%21%20Quero%20ver%20os%20modelos%20de%20Macaquinhos." target="_blank" rel="noopener">
+          <div class="foto sem-foto">Ver modelos</div><span>Macaquinhos</span></a></li>
+        <li><a href="https://wa.me/5516992746440?text=Oi%21%20Quero%20ver%20os%20modelos%20de%20Bodies%20e%20Croppeds." target="_blank" rel="noopener">
+          <div class="foto sem-foto">Ver modelos</div><span>Bodies e Croppeds</span></a></li>
+        <li><a href="https://wa.me/5516992746440?text=Oi%21%20Quero%20ver%20os%20modelos%20de%20Cal%C3%A7as." target="_blank" rel="noopener">
+          <img class="foto" src="imagens/calca.jpg" alt="Mulher com calça pantalona e blusa frente única verdes" width="900" height="1157" loading="lazy"><span>Calças</span></a></li>
+        <li><a href="https://wa.me/5516992746440?text=Oi%21%20Quero%20ver%20os%20modelos%20de%20Blusas%20e%20Batas." target="_blank" rel="noopener">
+          <div class="foto sem-foto">Ver modelos</div><span>Blusas e Batas</span></a></li>
+      </ul>
+    </section>
+
+    <section id="looks">
+      <h2>Inspirações de looks</h2>
+      <img class="foto" src="imagens/foto-secundarial.jpg" alt="Mulher de vestido curto branco em camadas, ao lado de uma escada" width="900" height="1159" loading="lazy">
+      <div id="instagram">
+        <iframe src="https://www.instagram.com/joylebrand/embed" title="Publicações da Joyle no Instagram" loading="lazy"></iframe>
+      </div>
+      <p><a href="https://www.instagram.com/joylebrand/" target="_blank" rel="noopener">Ver o perfil no Instagram</a></p>
+    </section>
+
+    <section id="sobre" class="texto">
+      <h2>Sobre a Joyle</h2>
+      <img class="foto" src="imagens/vestido.jpg" alt="Cliente de vestido longo vermelho fotografando-se no espelho da loja" width="900" height="1200" loading="lazy">
+      <p>A Joyle é uma loja de moda feminina do Jardim Florestan Fernandes. Atendemos na loja e pelo WhatsApp.</p>
+    </section>
+
+    <section id="visite" class="visite">
+      <h2>Visite a loja</h2>
+      <p id="status" aria-live="polite"></p>
+      <address>R. Emigdio Rosseto, 2597<br>Jardim Florestan Fernandes, Ribeirão Preto, SP</address>
+      <p>Terça a sábado, das 10h às 19h<br>Domingo, das 10h às 13h<br>Segunda, fechado</p>
+      <p><a class="botao" href="https://maps.app.goo.gl/2gYtQySogsHAQGZU7" target="_blank" rel="noopener">Como chegar</a></p>
+    </section>
+  </main>
+  <footer>
+    <p>© <span id="ano">2026</span> JOYLE BRAND</p>
+    <p><a href="https://www.instagram.com/joylebrand/">Instagram</a> <a href="https://wa.me/5516992746440?text=Oi%21%20Vim%20pelo%20site%20da%20Joyle.">WhatsApp</a></p>
+  </footer>
 </body>
 </html>
